@@ -1,4 +1,4 @@
-[[_TOC_]]
+
 
 ## General configuration
 The build generally requires [CMake][] (at least version 3.16) and a suitable toolchain to be installed on your system.
