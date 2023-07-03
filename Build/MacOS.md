@@ -20,7 +20,7 @@ You need to have [CMake][] and [Xcode][] installed.
      
 
 ## Toolchain files
-The parameter [`CMAKE_TOOLCHAIN_FILE`][CMAKE_TOOLCHAIN_FILE] is added in step 2 of the build instructions above and should point to a file containing a toolchain description. You can find more information on that topic [here](../Toolchains).
+The parameter [`CMAKE_TOOLCHAIN_FILE`][CMAKE_TOOLCHAIN_FILE] is added in step 2 of the build instructions above and should point to a file containing a toolchain description. You can find more information on that topic [here](Toolchains).
 
 We recommend using one of the following toolchain files:
 
