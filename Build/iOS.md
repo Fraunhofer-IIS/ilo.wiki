@@ -17,14 +17,15 @@ You need to have [CMake][] and [Xcode][] installed.
    The _build/_ folder should, dependent on the set configuration, now contain:
      - _lib/Release_ subfolder with the built project libraries
      - _doc/Release_ subfolder with the generated Doxygen documentation
+     
 
 ## Toolchain files
 The parameter [`CMAKE_TOOLCHAIN_FILE`][CMAKE_TOOLCHAIN_FILE] is added in step 2 of the build instructions above and should point to a file containing a toolchain description. You can find more information on that topic [here](../Toolchains).
 
 We recommend using one of the following toolchain files:
 
-- [ios_clang_arm64.cmake](../Toolchains/ios_clang_arm64.cmake)
-- [ios_clang_x86_64.cmake](../Toolchains/ios_clang_x86_64.cmake)
+- [ios_clang_arm64.cmake](Toolchains/ios_clang_arm64.cmake)
+- [ios_clang_x86_64.cmake](Toolchains/ios_clang_x86_64.cmake)
 
 [CMake]: https://cmake.org/
 [Xcode]: https://apps.apple.com/de/app/xcode/id497799835
