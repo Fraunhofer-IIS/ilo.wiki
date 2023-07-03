@@ -34,12 +34,12 @@ These are basic build instructions. For further information on your specific pla
 ## Target-specific build instructions
 
 We provide more detailed build instructions for the following platforms.
-- [Windows](Build/Windows)
-- [MacOS](Build/MacOS)
-- [Linux](Build/Linux)
-- [Android](Build/Android)
-- [iOS](Build/iOS)
-- [WebAssembly](Build/WebAssembly)
+- [Windows](Windows)
+- [MacOS](MacOS)
+- [Linux](Linux)
+- [Android](Android)
+- [iOS](iOS)
+- [WebAssembly](WebAssembly)
 
 For some platforms, we provide starter toolchain files. You can find more info [here](Toolchains). Further cross-compilation with specific toolchains can be achieved by providing your own [toolchain files][].
 
