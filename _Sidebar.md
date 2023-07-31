@@ -7,5 +7,4 @@
   - [Linux](https://github.com/Fraunhofer-IIS/ilo/wiki/Linux)
   - [Android](https://github.com/Fraunhofer-IIS/ilo/wiki/Android)
   - [iOS](https://github.com/Fraunhofer-IIS/ilo/wiki/iOS)
-  - [WebAssembly](https://github.com/Fraunhofer-IIS/ilo/wiki/WebAssembly)
   - [Toolchains](https://github.com/Fraunhofer-IIS/ilo/wiki/Toolchains)
