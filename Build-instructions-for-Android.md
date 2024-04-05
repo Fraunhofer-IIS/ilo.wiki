@@ -17,10 +17,9 @@ You need to have [CMake][] and the [Android NDK][NDK] installed.
    The _build/_ folder should, dependent on the set configuration, now contain:
      - _lib/_ subfolder with the built project libraries
      - _doc/_ subfolder with the generated Doxygen documentation
-     
 
 ## Toolchain files
-The parameter [`CMAKE_TOOLCHAIN_FILE`][CMAKE_TOOLCHAIN_FILE] is added in step 2 of the build instructions above and should point to a file containing a toolchain description. You can find more information on that topic [here](../Toolchains).
+The parameter [`CMAKE_TOOLCHAIN_FILE`][CMAKE_TOOLCHAIN_FILE] is added in step 2 of the build instructions above and should point to a file containing a toolchain description. You can find more information on that topic [here](Toolchains).
 
 We do not provide any toolchain files for Android builds, as the [Android NDK][NDK] ships with its own cross-compilation toolchain and toolchain file. It is located in _&lt;ndk_path&gt;/build/cmake/android.toolchain.cmake_, where _&lt;ndk_path&gt;_ is the install location of the Android NDK. The build configuration can be further controlled by setting the cache variables [`ANDROID_PLATFORM`][ANDROID_PLATFORM], [`ANDROID_ABI`][ANDROID_ABI] and [`ANDROID_STL`][ANDROID_STL] using the [`-D`][CMake D] option.
 

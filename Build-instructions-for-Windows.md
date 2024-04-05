@@ -17,7 +17,6 @@ You need to have [CMake][] and at least the [Visual Studio Build Tools][] instal
    The _build/_ folder should, dependent on the set configuration, now contain:
      - _lib/Release_ subfolder with the built project libraries
      - _doc/Release_ subfolder with the generated Doxygen documentation
-     
 
     Change the [`--config`][CMake config] option if needed.
 
