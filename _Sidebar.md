@@ -7,7 +7,6 @@
   - [Linux][]
   - [Android][]
   - [iOS][]
-  - [WebAssembly][]
   - [Toolchains][]
 
 [Home]: Home
@@ -17,5 +16,4 @@
 [Linux]: Build-instructions-for-Linux
 [Android]: Build-instructions-for-Android
 [iOS]: Build-instructions-for-iOS
-[WebAssembly]: Build-instructions-for-WebAssembly
 [Toolchains]: Toolchains
