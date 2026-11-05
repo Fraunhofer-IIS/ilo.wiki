@@ -1,6 +1,8 @@
 # Introduction
 **ilo** is a helper library used by various projects in the context of the [MPEG-H Audio decoder][decoder]. Please visit [www.mpegh.com][mpegh] to learn more about MPEG-H Audio.
 
+For an overview of the complete MPEG-H Audio receiver ecosystem, see the [MPEG-H Audio Wiki](https://github.com/Fraunhofer-IIS/mpeg-h-audio/wiki).
+
 # Supported architectures
 
 ilo is built and tested using the following architectures and toolchains:
